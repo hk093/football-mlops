@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/houss/Documents/football-mlops/mlruns/0/models/m-6340873c65814d398dbe31722a3319b1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.7.0
+model_id: m-6340873c65814d398dbe31722a3319b1
+model_size_bytes: 225459
+model_uuid: m-6340873c65814d398dbe31722a3319b1
+prompts: null
+run_id: 4bbc7d0f19554237936d44b8a2399f2b
+utc_time_created: '2026-01-26 12:41:50.514036'

@@ -1,0 +1,5 @@
+outs:
+- md5: cb0518e6dfe15d3aa641f0298c87e90f
+  size: 1345
+  hash: md5
+  path: best_model.pkl
